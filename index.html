@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tributo Facil</title>
+    <link rel="stylesheet" href="css/styles.css">
+<head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <span class="logo">Tributo Facil</span>
+            <nav>
+                <ul>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Beneficios</a></li>
+                    <li><a href="#">Preguntas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<main>  
+    <section class="hero">
+        <div class="container">
+            <h1>Tus impuestos, claros y a tiempo</h1>
+            <p>Consulta tus obligaciones, revisa comprobantes de pago y recibe alertas de vencimiento desde un solo lugar.</p>
+            <a href="#contacto" class="btn">Comenzar ahora</a>
+        </div>
+    </section>
+    <section id="servicios" class="container">
+        <h2>Servicios por segmento</h2>
+        <div class="grid grid-4">
+            <article class="card">
+                <h3>Personas naturales</h3>
+                <p>Consulta tus pagos, deudas, recibos por honorarios y declaraciones.</p>
+            </article>
+            <article class="card">
+                <h3>Emprendedores</h3>
+                <p>Orientación para emitir comprobantes electrónicos y declarar impuestos.</p>
+            </article>
+            <article class="card">
+                <h3>Empresas</h3>
+                <p>Gestiona declaraciones, pagos, comprobantes y reportes tributarios.</p>
+            </article>
+            <article class="card">
+                <h3>Contadores</h3>
+                <p>Información centralizada para asesorar mejor a tus clientes.</p>
+            </article>
+        </div>
+    </section>
+    <section id="beneficios" class="container">
+        <h2>Beneficios</h2>
+        <div class="grid grid-3">
+            <article class="card">
+                <h3>Alertas de vencimiento</h3>
+                <p>Avisos antes de que venzan tus pagos o declaraciones.</p>
+            </article>
+            <article class="card">
+                <h3>Comprobantes centralizados</h3>
+                <p>Revisa tus comprobantes ordenados y fecha de estado.</p>
+            </article>
+            <article class="card">
+                <h3>Acceso desde cualquier dispositivo</h3>
+                <p>Plataforma responsive, ideal para consultas desde el celular.</p>
+            </article>
+        </div>
+    </section>
+    <section id="preguntas" class="container">
+        <h2>Preguntas frecuentes</h2>
+        <details>
+            <summary>¿Cómo declaro mis impuestos?</summary>
+            <p>Ingresa a tu panel, selecciona el periodo y sigue la guia paso a paso</p>
+        </details>
+        <details>
+            <summary>¿Qué es un comprobante electronico?</summary>
+            <p>Es el documento digital que respalda una venta o servicio.</p>
+        </details>
+        <details>
+            <summary>¿Puedo usarlo desde mi celular?</summary>
+            <p>Sí, la plataforma es responsive y funciona en cualquier dispositivo.</p>
+        </details>
+    </section>
+    <section id="contacto" class="container">
+        <h2>Formulario de contacto</h2>
+        <form id= "contacForm" novalidate>
+            <div class="form-field">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required minlegth="3">
+                <span class="form-error" id="error-nombre"></span>
+            </div>
+            <div class="form-field">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="correo" required>
+                <span class="form-error" id="error-correo"></span>
+            </div>
+            <div class="form-field">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" required minlength="10"></textarea>
+                <span class="form-error" id="error-mensaje"></span>
+            </div>
+            <button type="submit">Enviar</button>
+            <p id="formStatus" role="status"></p>
+        </form>
+    </section>
+</main>
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Tributo Facil</p>
+    </div>
+    <script src="js/main.js"></script>
+</footer>
+</body>
+</html>
